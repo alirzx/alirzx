@@ -7,7 +7,7 @@
 
 <div align="center">
 
-# Alireza Hashemi
+# Alireza Hashemi.
 
 ### Applied AI & Machine Learning Engineer
 
